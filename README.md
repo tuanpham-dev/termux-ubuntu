@@ -1,3 +1,13 @@
+> [!IMPORTANT]
+> **This project is no longer maintained and has been archived.** Ubuntu 20.04 is past its standard support, and this setup (proot + VNC inside Termux) is slow compared with what Android devices can do today.
+>
+> **Try [Kestrel](https://github.com/tuanpham-dev/kestrel) instead**, its successor: a full Linux desktop (Debian, Ubuntu, Fedora or Arch with XFCE, KDE Plasma or GNOME) in one Android app.
+> - **No root, no Termux, no VNC:** Linux apps draw straight to the screen through Kestrel's own Wayland compositor.
+> - **2–23× faster than proot**, with **GPU acceleration** on Adreno (Vulkan 1.3, OpenGL 4.6).
+> - **Android integration:** Linux apps as Android windows (DeX and pop-up view), touch and trackpad modes, Android's keyboard pops up in Linux text fields, a PC keyboard and an on-screen gamepad.
+>
+> **[Download the latest release](https://github.com/tuanpham-dev/kestrel/releases/latest)**
+
 # Install Ubuntu20 on Termux Android
 
 This installs Ubuntu 20 with xfce4 desktop on Termux. All scripts are from Andronix, I just compose and edit them to make the installer easier and smoother. It includes:
